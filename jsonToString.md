@@ -5,6 +5,6 @@
    * @return  {String}  转化后的字符串
 
 ```
-var o = {a:1;b:2};
+var o = {a: 1, b: 2};
 snb.jsonToString(o); // a=1&b=2
 ```
