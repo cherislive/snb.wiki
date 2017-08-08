@@ -5,7 +5,7 @@
 
 ```
 snb.deferred().then(function(next){
-  next();//执行下一个
+  next(); // 执行下一个
 }).then(function(next){
 });
 ```
