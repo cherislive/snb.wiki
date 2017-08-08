@@ -6,6 +6,9 @@
   * @return  {Function}  节流方法
 
 ```
-var t = snb.throttle(function(){getUrl="";},3000);
-t();//3秒后将getUrl设置为空
+var getUrl = 'XXX';
+var t = snb.throttle(function(){
+  getUrl="";
+}, 3000);
+t(); // 3秒后将getUrl设置为空
 ```
