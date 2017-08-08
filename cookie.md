@@ -12,9 +12,12 @@
 | domain| String | | cookie所在的域
 | secure|boolean | | true时，创建的Cookie会被以安全的形式向服务器传输，也就是只能在 HTTPS 连接中被浏览器传递到服务器端进行会话验证
 
+
+
 ```
-snb.cookie("aa",1);//设置cookie值aa为1
-snb.cookie("aa");//获得cookie aa值
-snb.cookie("aa",1,{expires:1});//设置cookie值aa为1并且有效期为1天
-snb.removeCookie("aa");
+snb.cookie('aa',1); // 设置cookie值aa为1
+snb.cookie('aa'); // 获得cookie aa值
+snb.cookie('aa',1,{expires:1}); // 设置cookie值aa为1并且有效期为1天
+snb.cookie('aa', 1, {expires: new Date(Date.parse(new Date()) + 1000 * 60 * 60 * 4)}); // 2小时
+snb.removeCookie('aa');
 ```
