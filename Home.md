@@ -7,7 +7,9 @@
 
 > 需要注意的是，自动引入配置文件时，配置文件必须存在
 
+
 可以用以下四种方式来设置配置文件
+
 **1、直接引入**
 ```
 <script src="{your path}/snb.config.js"></script>
@@ -35,6 +37,10 @@
 snb.config.baseUrl = ''
 </script>
 ```
+
+
+
+
 ## 更多功能
 请在右侧page区查询你要使用的功能
 
