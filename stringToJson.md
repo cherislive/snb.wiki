@@ -5,5 +5,5 @@
    * @return  {String}  转化后的Json对象
 
 ```
-snb.stringToJson("a=1&b=2");  // {a:1,b:2}
+snb.stringToJson("a=1&b=2"); // {a: 1, b: 2}
 ```
