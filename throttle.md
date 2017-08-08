@@ -11,4 +11,16 @@ var t = snb.throttle(function(){
   getUrl="";
 }, 3000);
 t(); // 3秒后将getUrl设置为空
+
+// 避免重复操作
+var _lastState,
+    _lastUrlTimeout = snb.throttle(function(){
+      _lastState = "";
+    },1500);
+var handleClick = function (stateStr) {
+  if (_lastState === stateStr) {
+    return;
+  }
+  _lastState = stateStr
+};
 ```
