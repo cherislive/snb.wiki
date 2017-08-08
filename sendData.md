@@ -28,13 +28,13 @@
 
 ***
 ```
-wx.sendData('http://getData/getData',
+snb.sendData('http://getData/getData',
   'a=1&b=2',
   function (data) {
     console.log(data)
 });
 
-wx.sendData('http://getData/getData',
+snb.sendData('http://getData/getData',
   {
     showLoad: true,
     type: 'GET',
