@@ -4,5 +4,5 @@
    * @return  {String} 指定参数名的值
 
 ```
-snb.getParamByName("name");
+snb.getParamByName('name');
 ```
