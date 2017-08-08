@@ -20,11 +20,11 @@
 | async | boolean | true | 是否异步发送 |
 | context | object | | 回调函数中的this |
 | dataType | string | json | 数据类型 |
-| alertPrompt | boolean | true | 当返回数据中的{status}为{5}时自动弹出alert框，并显示数据中的message或info |
+| alertPrompt | boolean | true | 当返回数据中的 ***{status}*** 为 ***{5}*** 时自动弹出alert框，并显示数据中的message或info |
 
-> status的字段：**snb.config.dataFlag** （ajax请求返回数据成功与否的标示字段），在config文件中可配置
+> **status的字段**：**snb.config.dataFlag** （ajax请求返回数据成功与否的标示字段），在config文件中可配置
 
-> status的值5：**snb.config.dataDefaultAlertVal** （ajax请求返回数据中用于定义业务异常展示的数值），在config文件中可配置
+> **status的值5**：**snb.config.dataDefaultAlertVal** （ajax请求返回数据中用于定义业务异常展示的数值），在config文件中可配置
 
 ***
 ```
